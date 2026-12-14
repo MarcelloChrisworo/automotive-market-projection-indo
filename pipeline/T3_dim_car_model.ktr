@@ -1,0 +1,1397 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<transformation>
+  <info>
+    <name>T3_dim_car_model</name>
+    <description/>
+    <extended_description/>
+    <trans_version/>
+    <trans_type>Normal</trans_type>
+    <directory>/</directory>
+    <parameters>
+    </parameters>
+    <log>
+      <trans-log-table>
+        <connection/>
+        <schema/>
+        <table/>
+        <size_limit_lines/>
+        <interval/>
+        <timeout_days/>
+        <field>
+          <id>ID_BATCH</id>
+          <enabled>Y</enabled>
+          <name>ID_BATCH</name>
+        </field>
+        <field>
+          <id>CHANNEL_ID</id>
+          <enabled>Y</enabled>
+          <name>CHANNEL_ID</name>
+        </field>
+        <field>
+          <id>TRANSNAME</id>
+          <enabled>Y</enabled>
+          <name>TRANSNAME</name>
+        </field>
+        <field>
+          <id>STATUS</id>
+          <enabled>Y</enabled>
+          <name>STATUS</name>
+        </field>
+        <field>
+          <id>LINES_READ</id>
+          <enabled>Y</enabled>
+          <name>LINES_READ</name>
+          <subject/>
+        </field>
+        <field>
+          <id>LINES_WRITTEN</id>
+          <enabled>Y</enabled>
+          <name>LINES_WRITTEN</name>
+          <subject/>
+        </field>
+        <field>
+          <id>LINES_UPDATED</id>
+          <enabled>Y</enabled>
+          <name>LINES_UPDATED</name>
+          <subject/>
+        </field>
+        <field>
+          <id>LINES_INPUT</id>
+          <enabled>Y</enabled>
+          <name>LINES_INPUT</name>
+          <subject/>
+        </field>
+        <field>
+          <id>LINES_OUTPUT</id>
+          <enabled>Y</enabled>
+          <name>LINES_OUTPUT</name>
+          <subject/>
+        </field>
+        <field>
+          <id>LINES_REJECTED</id>
+          <enabled>Y</enabled>
+          <name>LINES_REJECTED</name>
+          <subject/>
+        </field>
+        <field>
+          <id>ERRORS</id>
+          <enabled>Y</enabled>
+          <name>ERRORS</name>
+        </field>
+        <field>
+          <id>STARTDATE</id>
+          <enabled>Y</enabled>
+          <name>STARTDATE</name>
+        </field>
+        <field>
+          <id>ENDDATE</id>
+          <enabled>Y</enabled>
+          <name>ENDDATE</name>
+        </field>
+        <field>
+          <id>LOGDATE</id>
+          <enabled>Y</enabled>
+          <name>LOGDATE</name>
+        </field>
+        <field>
+          <id>DEPDATE</id>
+          <enabled>Y</enabled>
+          <name>DEPDATE</name>
+        </field>
+        <field>
+          <id>REPLAYDATE</id>
+          <enabled>Y</enabled>
+          <name>REPLAYDATE</name>
+        </field>
+        <field>
+          <id>LOG_FIELD</id>
+          <enabled>Y</enabled>
+          <name>LOG_FIELD</name>
+        </field>
+        <field>
+          <id>EXECUTING_SERVER</id>
+          <enabled>N</enabled>
+          <name>EXECUTING_SERVER</name>
+        </field>
+        <field>
+          <id>EXECUTING_USER</id>
+          <enabled>N</enabled>
+          <name>EXECUTING_USER</name>
+        </field>
+        <field>
+          <id>CLIENT</id>
+          <enabled>N</enabled>
+          <name>CLIENT</name>
+        </field>
+      </trans-log-table>
+      <perf-log-table>
+        <connection/>
+        <schema/>
+        <table/>
+        <interval/>
+        <timeout_days/>
+        <field>
+          <id>ID_BATCH</id>
+          <enabled>Y</enabled>
+          <name>ID_BATCH</name>
+        </field>
+        <field>
+          <id>SEQ_NR</id>
+          <enabled>Y</enabled>
+          <name>SEQ_NR</name>
+        </field>
+        <field>
+          <id>LOGDATE</id>
+          <enabled>Y</enabled>
+          <name>LOGDATE</name>
+        </field>
+        <field>
+          <id>TRANSNAME</id>
+          <enabled>Y</enabled>
+          <name>TRANSNAME</name>
+        </field>
+        <field>
+          <id>STEPNAME</id>
+          <enabled>Y</enabled>
+          <name>STEPNAME</name>
+        </field>
+        <field>
+          <id>STEP_COPY</id>
+          <enabled>Y</enabled>
+          <name>STEP_COPY</name>
+        </field>
+        <field>
+          <id>LINES_READ</id>
+          <enabled>Y</enabled>
+          <name>LINES_READ</name>
+        </field>
+        <field>
+          <id>LINES_WRITTEN</id>
+          <enabled>Y</enabled>
+          <name>LINES_WRITTEN</name>
+        </field>
+        <field>
+          <id>LINES_UPDATED</id>
+          <enabled>Y</enabled>
+          <name>LINES_UPDATED</name>
+        </field>
+        <field>
+          <id>LINES_INPUT</id>
+          <enabled>Y</enabled>
+          <name>LINES_INPUT</name>
+        </field>
+        <field>
+          <id>LINES_OUTPUT</id>
+          <enabled>Y</enabled>
+          <name>LINES_OUTPUT</name>
+        </field>
+        <field>
+          <id>LINES_REJECTED</id>
+          <enabled>Y</enabled>
+          <name>LINES_REJECTED</name>
+        </field>
+        <field>
+          <id>ERRORS</id>
+          <enabled>Y</enabled>
+          <name>ERRORS</name>
+        </field>
+        <field>
+          <id>INPUT_BUFFER_ROWS</id>
+          <enabled>Y</enabled>
+          <name>INPUT_BUFFER_ROWS</name>
+        </field>
+        <field>
+          <id>OUTPUT_BUFFER_ROWS</id>
+          <enabled>Y</enabled>
+          <name>OUTPUT_BUFFER_ROWS</name>
+        </field>
+      </perf-log-table>
+      <channel-log-table>
+        <connection/>
+        <schema/>
+        <table/>
+        <timeout_days/>
+        <field>
+          <id>ID_BATCH</id>
+          <enabled>Y</enabled>
+          <name>ID_BATCH</name>
+        </field>
+        <field>
+          <id>CHANNEL_ID</id>
+          <enabled>Y</enabled>
+          <name>CHANNEL_ID</name>
+        </field>
+        <field>
+          <id>LOG_DATE</id>
+          <enabled>Y</enabled>
+          <name>LOG_DATE</name>
+        </field>
+        <field>
+          <id>LOGGING_OBJECT_TYPE</id>
+          <enabled>Y</enabled>
+          <name>LOGGING_OBJECT_TYPE</name>
+        </field>
+        <field>
+          <id>OBJECT_NAME</id>
+          <enabled>Y</enabled>
+          <name>OBJECT_NAME</name>
+        </field>
+        <field>
+          <id>OBJECT_COPY</id>
+          <enabled>Y</enabled>
+          <name>OBJECT_COPY</name>
+        </field>
+        <field>
+          <id>REPOSITORY_DIRECTORY</id>
+          <enabled>Y</enabled>
+          <name>REPOSITORY_DIRECTORY</name>
+        </field>
+        <field>
+          <id>FILENAME</id>
+          <enabled>Y</enabled>
+          <name>FILENAME</name>
+        </field>
+        <field>
+          <id>OBJECT_ID</id>
+          <enabled>Y</enabled>
+          <name>OBJECT_ID</name>
+        </field>
+        <field>
+          <id>OBJECT_REVISION</id>
+          <enabled>Y</enabled>
+          <name>OBJECT_REVISION</name>
+        </field>
+        <field>
+          <id>PARENT_CHANNEL_ID</id>
+          <enabled>Y</enabled>
+          <name>PARENT_CHANNEL_ID</name>
+        </field>
+        <field>
+          <id>ROOT_CHANNEL_ID</id>
+          <enabled>Y</enabled>
+          <name>ROOT_CHANNEL_ID</name>
+        </field>
+      </channel-log-table>
+      <step-log-table>
+        <connection/>
+        <schema/>
+        <table/>
+        <timeout_days/>
+        <field>
+          <id>ID_BATCH</id>
+          <enabled>Y</enabled>
+          <name>ID_BATCH</name>
+        </field>
+        <field>
+          <id>CHANNEL_ID</id>
+          <enabled>Y</enabled>
+          <name>CHANNEL_ID</name>
+        </field>
+        <field>
+          <id>LOG_DATE</id>
+          <enabled>Y</enabled>
+          <name>LOG_DATE</name>
+        </field>
+        <field>
+          <id>TRANSNAME</id>
+          <enabled>Y</enabled>
+          <name>TRANSNAME</name>
+        </field>
+        <field>
+          <id>STEPNAME</id>
+          <enabled>Y</enabled>
+          <name>STEPNAME</name>
+        </field>
+        <field>
+          <id>STEP_COPY</id>
+          <enabled>Y</enabled>
+          <name>STEP_COPY</name>
+        </field>
+        <field>
+          <id>LINES_READ</id>
+          <enabled>Y</enabled>
+          <name>LINES_READ</name>
+        </field>
+        <field>
+          <id>LINES_WRITTEN</id>
+          <enabled>Y</enabled>
+          <name>LINES_WRITTEN</name>
+        </field>
+        <field>
+          <id>LINES_UPDATED</id>
+          <enabled>Y</enabled>
+          <name>LINES_UPDATED</name>
+        </field>
+        <field>
+          <id>LINES_INPUT</id>
+          <enabled>Y</enabled>
+          <name>LINES_INPUT</name>
+        </field>
+        <field>
+          <id>LINES_OUTPUT</id>
+          <enabled>Y</enabled>
+          <name>LINES_OUTPUT</name>
+        </field>
+        <field>
+          <id>LINES_REJECTED</id>
+          <enabled>Y</enabled>
+          <name>LINES_REJECTED</name>
+        </field>
+        <field>
+          <id>ERRORS</id>
+          <enabled>Y</enabled>
+          <name>ERRORS</name>
+        </field>
+        <field>
+          <id>LOG_FIELD</id>
+          <enabled>N</enabled>
+          <name>LOG_FIELD</name>
+        </field>
+      </step-log-table>
+      <metrics-log-table>
+        <connection/>
+        <schema/>
+        <table/>
+        <timeout_days/>
+        <field>
+          <id>ID_BATCH</id>
+          <enabled>Y</enabled>
+          <name>ID_BATCH</name>
+        </field>
+        <field>
+          <id>CHANNEL_ID</id>
+          <enabled>Y</enabled>
+          <name>CHANNEL_ID</name>
+        </field>
+        <field>
+          <id>LOG_DATE</id>
+          <enabled>Y</enabled>
+          <name>LOG_DATE</name>
+        </field>
+        <field>
+          <id>METRICS_DATE</id>
+          <enabled>Y</enabled>
+          <name>METRICS_DATE</name>
+        </field>
+        <field>
+          <id>METRICS_CODE</id>
+          <enabled>Y</enabled>
+          <name>METRICS_CODE</name>
+        </field>
+        <field>
+          <id>METRICS_DESCRIPTION</id>
+          <enabled>Y</enabled>
+          <name>METRICS_DESCRIPTION</name>
+        </field>
+        <field>
+          <id>METRICS_SUBJECT</id>
+          <enabled>Y</enabled>
+          <name>METRICS_SUBJECT</name>
+        </field>
+        <field>
+          <id>METRICS_TYPE</id>
+          <enabled>Y</enabled>
+          <name>METRICS_TYPE</name>
+        </field>
+        <field>
+          <id>METRICS_VALUE</id>
+          <enabled>Y</enabled>
+          <name>METRICS_VALUE</name>
+        </field>
+      </metrics-log-table>
+    </log>
+    <maxdate>
+      <connection/>
+      <table/>
+      <field/>
+      <offset>0.0</offset>
+      <maxdiff>0.0</maxdiff>
+    </maxdate>
+    <size_rowset>10000</size_rowset>
+    <sleep_time_empty>50</sleep_time_empty>
+    <sleep_time_full>50</sleep_time_full>
+    <unique_connections>N</unique_connections>
+    <feedback_shown>Y</feedback_shown>
+    <feedback_size>50000</feedback_size>
+    <using_thread_priorities>Y</using_thread_priorities>
+    <shared_objects_file/>
+    <capture_step_performance>N</capture_step_performance>
+    <step_performance_capturing_delay>1000</step_performance_capturing_delay>
+    <step_performance_capturing_size_limit>100</step_performance_capturing_size_limit>
+    <dependencies>
+    </dependencies>
+    <partitionschemas>
+    </partitionschemas>
+    <slaveservers>
+    </slaveservers>
+    <clusterschemas>
+    </clusterschemas>
+    <created_user>-</created_user>
+    <created_date>2026/12/05 12:33:08.410</created_date>
+    <modified_user>-</modified_user>
+    <modified_date>2026/12/05 12:33:08.410</modified_date>
+    <key_for_session_key/>
+    <is_key_private>N</is_key_private>
+  </info>
+  <notepads>
+  </notepads>
+  <connection>
+    <name>gaikindo_analysis_2026_db</name>
+    <server>localhost</server>
+    <type>POSTGRESQL</type>
+    <access>Native</access>
+    <database>gaikindo_analysis_2026_db</database>
+    <port>5432</port>
+    <username>postgres</username>
+    <password>Encrypted 2be98af835be3b6d4b918be64d1caf69e</password>
+    <servername/>
+    <data_tablespace/>
+    <index_tablespace/>
+    <attributes>
+      <attribute>
+        <code>FORCE_IDENTIFIERS_TO_LOWERCASE</code>
+        <attribute>N</attribute>
+      </attribute>
+      <attribute>
+        <code>FORCE_IDENTIFIERS_TO_UPPERCASE</code>
+        <attribute>N</attribute>
+      </attribute>
+      <attribute>
+        <code>IS_CLUSTERED</code>
+        <attribute>N</attribute>
+      </attribute>
+      <attribute>
+        <code>PORT_NUMBER</code>
+        <attribute>5432</attribute>
+      </attribute>
+      <attribute>
+        <code>PRESERVE_RESERVED_WORD_CASE</code>
+        <attribute>Y</attribute>
+      </attribute>
+      <attribute>
+        <code>QUOTE_ALL_FIELDS</code>
+        <attribute>N</attribute>
+      </attribute>
+      <attribute>
+        <code>SUPPORTS_BOOLEAN_DATA_TYPE</code>
+        <attribute>Y</attribute>
+      </attribute>
+      <attribute>
+        <code>SUPPORTS_TIMESTAMP_DATA_TYPE</code>
+        <attribute>Y</attribute>
+      </attribute>
+      <attribute>
+        <code>USE_POOLING</code>
+        <attribute>N</attribute>
+      </attribute>
+    </attributes>
+  </connection>
+  <order>
+    <hop>
+      <from>CSV file input</from>
+      <to>Modified JavaScript value</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Combination lookup/update</from>
+      <to>Insert / update</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Filter rows</from>
+      <to>Row normaliser</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Modified JavaScript value</from>
+      <to>Filter rows</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Row normaliser</from>
+      <to>Value mapper</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Select values</from>
+      <to>Add constants</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Value mapper</from>
+      <to>Select values</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Add constants</from>
+      <to>Combination lookup/update brand</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Combination lookup/update brand</from>
+      <to>Combination lookup/update</to>
+      <enabled>Y</enabled>
+    </hop>
+  </order>
+  <step>
+    <name>Add constants</name>
+    <type>Constant</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <fields>
+      <field>
+        <name>year_num</name>
+        <type>Integer</type>
+        <format/>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif>2026</nullif>
+        <length>-1</length>
+        <precision>-1</precision>
+        <set_empty_string>N</set_empty_string>
+      </field>
+    </fields>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>976</xloc>
+      <yloc>272</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
+    <name>CSV file input</name>
+    <type>CsvInput</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <filename>C:\Users\marke\Documents\MainSRC\Project\AnalisisGaikindo_2026\data\source\lake-raw\3_GAIKINDO_wholesales_data_janokt_2026.csv</filename>
+    <filename_field/>
+    <rownum_field/>
+    <include_filename>N</include_filename>
+    <separator>~</separator>
+    <enclosure>"</enclosure>
+    <header>N</header>
+    <buffer_size>50000</buffer_size>
+    <lazy_conversion>N</lazy_conversion>
+    <add_filename_result>N</add_filename_result>
+    <parallel>N</parallel>
+    <newline_possible>N</newline_possible>
+    <format>mixed</format>
+    <encoding>UTF-8</encoding>
+    <fields>
+      <field>
+        <name>Field_000</name>
+        <type>String</type>
+        <format/>
+        <currency>IDR</currency>
+        <decimal>.</decimal>
+        <group>,</group>
+        <length>243</length>
+        <precision>-1</precision>
+        <trim_type>none</trim_type>
+      </field>
+    </fields>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>176</xloc>
+      <yloc>272</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
+    <name>Combination lookup/update</name>
+    <type>CombinationLookup</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <schema>public</schema>
+    <table>dim_car_model</table>
+    <connection>gaikindo_analysis_2026_db</connection>
+    <commit>1</commit>
+    <cache_size>9999</cache_size>
+    <replace>Y</replace>
+    <preloadCache>N</preloadCache>
+    <crc>N</crc>
+    <crcfield>hashcode</crcfield>
+    <fields>
+      <key>
+        <name>brand_id</name>
+        <lookup>brand_id</lookup>
+      </key>
+      <key>
+        <name>model_name</name>
+        <lookup>model_name</lookup>
+      </key>
+      <key>
+        <name>transmission</name>
+        <lookup>transmission</lookup>
+      </key>
+      <key>
+        <name>fuel_type</name>
+        <lookup>fuel_type</lookup>
+      </key>
+      <return>
+        <name>model_id</name>
+        <creation_method>autoinc</creation_method>
+        <use_autoinc>Y</use_autoinc>
+      </return>
+    </fields>
+    <sequence/>
+    <last_update_field/>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>1136</xloc>
+      <yloc>272</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
+    <name>Filter rows</name>
+    <type>FilterRows</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <send_true_to>Row normaliser</send_true_to>
+    <send_false_to/>
+    <compare>
+      <condition>
+        <negated>N</negated>
+        <leftvalue>keep_row</leftvalue>
+        <function>=</function>
+        <rightvalue/>
+        <value>
+          <name>constant</name>
+          <type>String</type>
+          <text>Y</text>
+          <length>-1</length>
+          <precision>-1</precision>
+          <isnull>N</isnull>
+          <mask/>
+        </value>
+      </condition>
+    </compare>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>496</xloc>
+      <yloc>272</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
+    <name>Insert / update</name>
+    <type>InsertUpdate</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <connection>gaikindo_analysis_2026_db</connection>
+    <commit>1</commit>
+    <update_bypassed>N</update_bypassed>
+    <lookup>
+      <schema>public</schema>
+      <table>fact_car_wholesales</table>
+      <key>
+        <name>model_id</name>
+        <field>model_id</field>
+        <condition>=</condition>
+        <name2/>
+      </key>
+      <key>
+        <name>year_num</name>
+        <field>year_num</field>
+        <condition>=</condition>
+        <name2/>
+      </key>
+      <key>
+        <name>month_num</name>
+        <field>month_num</field>
+        <condition>=</condition>
+        <name2/>
+      </key>
+      <value>
+        <name>model_id</name>
+        <rename>model_id</rename>
+        <update>N</update>
+      </value>
+      <value>
+        <name>year_num</name>
+        <rename>year_num</rename>
+        <update>N</update>
+      </value>
+      <value>
+        <name>month_num</name>
+        <rename>month_num</rename>
+        <update>N</update>
+      </value>
+      <value>
+        <name>month_name</name>
+        <rename>month_name</rename>
+        <update>Y</update>
+      </value>
+      <value>
+        <name>units</name>
+        <rename>units</rename>
+        <update>Y</update>
+      </value>
+    </lookup>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>1296</xloc>
+      <yloc>272</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
+    <name>Modified JavaScript value</name>
+    <type>ScriptValueMod</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <compatible>N</compatible>
+    <optimizationLevel>9</optimizationLevel>
+    <jsScripts>
+      <jsScript>
+        <jsScript_type>0</jsScript_type>
+        <jsScript_name>Script 1</jsScript_name>
+        <jsScript_script>// 1. Declare all output fields at the top so "Get variables" always succeeds
+var keep_row = "N";
+var brand_name = "";
+var model_name = "";
+var transmission = "";
+var fuel_type = "";
+var jan = 0;
+var feb = 0;
+var mar = 0;
+var apr = 0;
+var may = 0;
+var jun = 0;
+var jul = 0;
+var aug = 0;
+var sep = 0;
+var oct = 0;
+
+// Persistent brand state across grouped model rows
+if (typeof current_brand === "undefined") { var current_brand = ""; }
+
+var BRANDS = [
+  "MERCEDES-BENZ PC", "MERCEDES BENZ PC", "MERCEDES-BENZ CV", "MERCEDES BENZ CV",
+  "MERCEDES-BENZ", "MERCEDES BENZ", "MITSUBISHI MOTORS", "MITSUBISHI FUSO",
+  "MORRIS GARAGE", "MORRIS GARAGES", "GREAT WALL", "LAND ROVER", "ASTON MARTIN",
+  "ROLLS ROYCE", "ROLLS-ROYCE", "ALFA ROMEO", "UD TRUCKS", "UD TRUCK", "DONGFENG",
+  "TOYOTA", "DAIHATSU", "HONDA", "MITSUBISHI", "SUZUKI", "HYUNDAI", "WULING",
+  "CHERY", "BYD", "DENZA", "DANZA", "MAZDA", "NISSAN", "ISUZU", "HINO",
+  "BMW", "LEXUS", "KIA", "MG", "VOLVO", "AUDI", "FORD", "AION", "NETA",
+  "XPENG", "X-PENG", "ZEEKR", "GEELY", "JAECOO", "JETOUR", "BAIC", "GWM",
+  "MAXUS", "SUBARU", "PEUGEOT", "CITROEN", "RENAULT", "VOLKSWAGEN", "VW",
+  "MINI", "PORSCHE", "FERRARI", "LAMBORGHINI", "MASERATI", "BENTLEY", "JAGUAR",
+  "DFSK", "SERES", "VINFAST", "ALEKTRA", "POLYTRON", "FAW", "SCANIA", "MAN", "IVECO", "TATA"
+];
+
+function normalizeBrand(b) {
+  var s = String(b || "").toUpperCase().replace(/\s+/g, " ").replace(/^\s+|\s+$/g, "");
+  if (s == "DANZA") return "DENZA";
+  if (s == "MERCEDES BENZ PC") return "MERCEDES-BENZ PC";
+  if (s == "MERCEDES BENZ CV") return "MERCEDES-BENZ CV";
+  if (s == "MERCEDES BENZ") return "MERCEDES-BENZ";
+  if (s == "MORRIS GARAGE") return "MORRIS GARAGES";
+  if (s == "X-PENG") return "XPENG";
+  if (s == "UD TRUCK") return "UD TRUCKS";
+  return s;
+}
+
+function parseIndoInt(val) {
+  if (!val) return 0;
+  var s = String(val).replace(/^\s+|\s+$/g, "");
+  if (s == "-" || s == "" || s == "0") return 0;
+  if (s.indexOf(".") >= 0) {
+    return Math.round(parseFloat(s) * 1000);
+  }
+  var n = parseInt(s, 10);
+  return isNaN(n) ? 0 : n;
+}
+
+// 2. Reconstruct line by removing PDF-to-CSV quote/comma splits
+var raw = String(Field_000 || "").replace(/^\s+|\s+$/g, "");
+var line = raw.replace(/^"|"$/g, "").replace(/","/g, "");
+var upper_line = line.toUpperCase();
+
+// 3. Match data rows ending in Share% Market% Total (excluding 100% subtotal rows)
+var tail_m = line.match(/(\d+%)\s*(\d+%)\s*([\d.\-]+)\s*$/);
+
+if (tail_m &amp;&amp; tail_m[1] != "100%" &amp;&amp; upper_line.indexOf("TOTAL") == -1 &amp;&amp; upper_line.indexOf("CUMULATIVE") == -1) {
+  var prefix = line.substring(0, tail_m.index);
+
+  // Anchor 1: Extract Jan..Oct immediately after Origin Country
+  var country_re = /(?:Indonesia|Thailand|China|Japan|Germany|South Korea|Korea|USA|United States|Hungary|Malaysia|India|UK|United Kingdom|England|France|Italy|Spain|Sweden|Czech Republic|Czech|Brazil|Mexico|Vietnam|Taiwan|Austria|Belgium|Netherlands|Poland|Slovakia|South Africa|Australia|Canada|Turkey|Russia)/gi;
+  var last_country = null;
+  var cm;
+  while ((cm = country_re.exec(prefix)) !== null) {
+    last_country = cm;
+  }
+
+  // Anchor 2: Extract [CC] + [Transmission] + [Fuel] after Model Name
+  var spec_m = prefix.match(/(\d\.\d{3}|\d{2,4}|-)\s{3,}(CVT|E-CVT|AMT|DCT|EVT|AT|MT|-)\s*(PHEV|MHEV|HEV|BEV|EV|G|D|-)(?=[\d\s\-])/);
+
+  if (last_country &amp;&amp; spec_m) {
+    var months_str = prefix.substring(last_country.index + last_country[0].length);
+    var m_tokens = months_str.match(/(?:\d+(?:\.\d+)?|-)/g) || [];
+
+    var left = prefix.substring(0, spec_m.index).replace(/^\s+|\s+$/g, "");
+    // Strip glued category/section headers before brand name
+    left = left.replace(/^(?:SEDAN|4X2|4X4|BUS|PICK\s*UP|TRUCK|DOUBLE\s*CABIN|LCGC|TYPE\[G\/D\])/i, "").replace(/^\s+|\s+$/g, "");
+    left = left.replace(/^(?:CC\s*[&lt;&gt;=]*\s*[\d.\-\s]+(?:\[[GD/]+\])?|TYPE\[G\/D\])/i, "").replace(/^\s+|\s+$/g, "");
+    left = left.replace(/^CBU\s+/i, "").replace(/^\s+|\s+$/g, "");
+
+    var upper_left = left.toUpperCase();
+    for (var b = 0; b &lt; BRANDS.length; b++) {
+      if (upper_left.indexOf(BRANDS[b]) === 0) {
+        current_brand = normalizeBrand(BRANDS[b]);
+        left = left.substring(BRANDS[b].length).replace(/^\s+|\s+$/g, "");
+        break;
+      }
+    }
+
+    var clean_model = left.toUpperCase().replace(/\s+/g, " ").replace(/^\s+|\s+$/g, "");
+
+    if (current_brand !== "" &amp;&amp; clean_model !== "" &amp;&amp; m_tokens.length >= 10) {
+      keep_row = "Y";
+      brand_name = current_brand;
+      model_name = clean_model;
+      transmission = (spec_m[2] &amp;&amp; spec_m[2] != "-") ? spec_m[2] : "N/A";
+      fuel_type = (spec_m[3] &amp;&amp; spec_m[3] != "-") ? spec_m[3] : "N/A";
+
+      var m = [];
+      for (var j = 0; j &lt; 10; j++) {
+        m.push(parseIndoInt(m_tokens[j]));
+      }
+
+      // Fix exact thousands where Excel dropped ".000"
+      for (var k = 0; k &lt; 10; k++) {
+        var raw_v = m_tokens[k];
+        if (raw_v &amp;&amp; raw_v.indexOf(".") == -1 &amp;&amp; m[k] > 0 &amp;&amp; m[k] &lt; 20) {
+          var prev_v = k > 0 ? m[k - 1] : 0;
+          var next_v = k &lt; 9 ? m[k + 1] : 0;
+          if (prev_v >= 1000 || next_v >= 1000) {
+            m[k] = m[k] * 1000;
+          }
+        }
+      }
+
+      jan = m[0]; feb = m[1]; mar = m[2]; apr = m[3]; may = m[4];
+      jun = m[5]; jul = m[6]; aug = m[7]; sep = m[8]; oct = m[9];
+    }
+  }
+}</jsScript_script>
+      </jsScript>
+    </jsScripts>
+    <fields>
+      <field>
+        <name>keep_row</name>
+        <rename>keep_row</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>metric_type</name>
+        <rename>metric_type</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>brand_name</name>
+        <rename>brand_name</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>jan</name>
+        <rename>jan</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>feb</name>
+        <rename>feb</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>mar</name>
+        <rename>mar</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>apr</name>
+        <rename>apr</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>may</name>
+        <rename>may</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>jun</name>
+        <rename>jun</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>jul</name>
+        <rename>jul</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>aug</name>
+        <rename>aug</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>sep</name>
+        <rename>sep</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>oct</name>
+        <rename>oct</rename>
+        <type>Integer</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>keep_row</name>
+        <rename>keep_row</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>metric_type</name>
+        <rename>metric_type</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>model_name</name>
+        <rename>model_name</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>transmission</name>
+        <rename>transmission</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+      <field>
+        <name>fuel_type</name>
+        <rename>fuel_type</rename>
+        <type>String</type>
+        <length>-1</length>
+        <precision>-1</precision>
+        <replace>N</replace>
+      </field>
+    </fields>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>352</xloc>
+      <yloc>272</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
+    <name>Row normaliser</name>
+    <type>Normaliser</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <typefield>month_name</typefield>
+    <fields>
+      <field>
+        <name>jan</name>
+        <value>jan</value>
+        <norm>units</norm>
+      </field>
+      <field>
+        <name>feb</name>
+        <value>feb</value>
+        <norm>units</norm>
+      </field>
+      <field>
+        <name>mar</name>
+        <value>mar</value>
+        <norm>units</norm>
+      </field>
+      <field>
+        <name>apr</name>
+        <value>apr</value>
+        <norm>units</norm>
+      </field>
+      <field>
+        <name>may</name>
+        <value>may</value>
+        <norm>units</norm>
+      </field>
+      <field>
+        <name>jun</name>
+        <value>jun</value>
+        <norm>units</norm>
+      </field>
+      <field>
+        <name>jul</name>
+        <value>jul</value>
+        <norm>units</norm>
+      </field>
+      <field>
+        <name>aug</name>
+        <value>aug</value>
+        <norm>units</norm>
+      </field>
+      <field>
+        <name>sep</name>
+        <value>sep</value>
+        <norm>units</norm>
+      </field>
+      <field>
+        <name>oct</name>
+        <value>oct</value>
+        <norm>units</norm>
+      </field>
+    </fields>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>624</xloc>
+      <yloc>272</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
+    <name>Select values</name>
+    <type>SelectValues</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <fields>
+      <select_unspecified>N</select_unspecified>
+      <meta>
+        <name>month_num</name>
+        <rename>month_num</rename>
+        <type>Integer</type>
+        <length>-2</length>
+        <precision>-2</precision>
+        <conversion_mask/>
+        <date_format_lenient>false</date_format_lenient>
+        <date_format_locale/>
+        <date_format_timezone/>
+        <lenient_string_to_number>false</lenient_string_to_number>
+        <encoding/>
+        <decimal_symbol/>
+        <grouping_symbol/>
+        <currency_symbol/>
+        <storage_type/>
+      </meta>
+    </fields>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>864</xloc>
+      <yloc>272</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
+    <name>Value mapper</name>
+    <type>ValueMapper</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <field_to_use>month_name</field_to_use>
+    <target_field>month_num</target_field>
+    <non_match_default/>
+    <fields>
+      <field>
+        <source_value>jan</source_value>
+        <target_value>1</target_value>
+      </field>
+      <field>
+        <source_value>feb</source_value>
+        <target_value>2</target_value>
+      </field>
+      <field>
+        <source_value>mar</source_value>
+        <target_value>3</target_value>
+      </field>
+      <field>
+        <source_value>apr</source_value>
+        <target_value>4</target_value>
+      </field>
+      <field>
+        <source_value>may</source_value>
+        <target_value>5</target_value>
+      </field>
+      <field>
+        <source_value>jun</source_value>
+        <target_value>6</target_value>
+      </field>
+      <field>
+        <source_value>jul</source_value>
+        <target_value>7</target_value>
+      </field>
+      <field>
+        <source_value>aug</source_value>
+        <target_value>8</target_value>
+      </field>
+      <field>
+        <source_value>sep</source_value>
+        <target_value>9</target_value>
+      </field>
+      <field>
+        <source_value>oct</source_value>
+        <target_value>10</target_value>
+      </field>
+    </fields>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>752</xloc>
+      <yloc>272</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
+    <name>Combination lookup/update brand</name>
+    <type>CombinationLookup</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <schema>public</schema>
+    <table>dim_brand</table>
+    <connection>gaikindo_analysis_2026_db</connection>
+    <commit>1</commit>
+    <cache_size>9999</cache_size>
+    <replace>Y</replace>
+    <preloadCache>N</preloadCache>
+    <crc>N</crc>
+    <crcfield>hashcode</crcfield>
+    <fields>
+      <key>
+        <name>brand_name</name>
+        <lookup>brand_name</lookup>
+      </key>
+      <return>
+        <name>brand_id</name>
+        <creation_method>autoinc</creation_method>
+        <use_autoinc>Y</use_autoinc>
+      </return>
+    </fields>
+    <sequence/>
+    <last_update_field/>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>1056</xloc>
+      <yloc>368</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
+    <name>Automatic documentation output</name>
+    <type>AutoDoc</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <filename_field/>
+    <file_type_field/>
+    <target_file>${Internal.Entry.Current.Directory}/kettle-autodoc.pdf</target_file>
+    <output_type>PDF</output_type>
+    <include_name>Y</include_name>
+    <include_description>Y</include_description>
+    <include_extended_description>Y</include_extended_description>
+    <include_creation>Y</include_creation>
+    <include_modification>Y</include_modification>
+    <include_image>Y</include_image>
+    <include_logging_config>Y</include_logging_config>
+    <include_last_exec_result>N</include_last_exec_result>
+    <include_image_area_list>N</include_image_area_list>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>288</xloc>
+      <yloc>400</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step_error_handling>
+  </step_error_handling>
+  <slave-step-copy-partition-distribution>
+  </slave-step-copy-partition-distribution>
+  <slave_transformation>N</slave_transformation>
+  <attributes/>
+</transformation>
